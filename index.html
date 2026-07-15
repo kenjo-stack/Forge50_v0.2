@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>⚒ FORGE50</title>
+
+<meta name="theme-color" content="#ff7a00">
+
+<link rel="manifest" href="manifest.json">
+
+<link rel="stylesheet" href="css/style.css">
+<link rel="stylesheet" href="css/layout.css">
+<link rel="stylesheet" href="css/components.css">
+<link rel="stylesheet" href="css/app.css">
+
+<link rel="apple-touch-icon" href="assets/icon-192.png">
+
+</head>
+
+<body>
+
+<div id="app">
+
+<header class="topbar">
+
+<div>
+
+<h1>⚒ FORGE50</h1>
+
+<p class="subtitle">
+
+Upper Body Specialist
+
+</p>
+
+</div>
+
+<div class="version">
+
+v0.2.5
+
+</div>
+
+</header>
+
+<main id="pages">
+
+<!-- HOME -->
+
+<section id="homeScreen" class="screen active">
+
+<div id="homeContainer">
+
+<div class="card hero">
+
+<h2>Welcome Back</h2>
+
+<p>
+
+Forge Strength. Build Muscle.
+
+</p>
+
+<button id="startWorkoutButton" class="primary-btn">
+
+Start Today's Workout
+
+</button>
+
+</div>
+
+<div id="dashboardContainer"></div>
+
+</div>
+
+</section>
+
+<!-- WORKOUT -->
+
+<section id="workoutScreen" class="screen">
+
+<div id="workoutContainer"></div>
+
+</section>
+
+<!-- PROGRESS -->
+
+<section id="progressScreen" class="screen">
+
+<div id="progressContainer"></div>
+
+</section>
+
+<!-- SETTINGS -->
+
+<section id="settingsScreen" class="screen">
+
+<div id="settingsContainer"></div>
+
+</section>
+
+</main>
+
+<nav class="bottom-nav">
+
+<button
+class="nav-btn active"
+data-screen="homeScreen">
+
+🏠
+
+<span>Home</span>
+
+</button>
+
+<button
+class="nav-btn"
+data-screen="workoutScreen">
+
+💪
+
+<span>Workout</span>
+
+</button>
+
+<button
+class="nav-btn"
+data-screen="progressScreen">
+
+📈
+
+<span>Progress</span>
+
+</button>
+
+<button
+class="nav-btn"
+data-screen="settingsScreen">
+
+⚙️
+
+<span>Settings</span>
+
+</button>
+
+</nav>
+
+</div>
+
+<script src="js/utils.js"></script>
+<script src="js/storage.js"></script>
+<script src="js/timer.js"></script>
+<script src="js/progress.js"></script>
+<script src="js/data.js"></script>
+<script src="js/navigation.js"></script>
+<script src="js/workouts.js"></script>
+
+<script src="components/dashboard.js"></script>
+<script src="components/exerciseCard.js"></script>
+<script src="components/progressCard.js"></script>
+<script src="components/timerCard.js"></script>
+<script src="components/bottomNav.js"></script>
+
+<script src="pages/home.js"></script>
+<script src="pages/workout.js"></script>
+<script src="pages/progress.js"></script>
+<script src="pages/settings.js"></script>
+
+<script src="js/router.js"></script>
+<script src="js/app.js"></script>
+
+</body>
+
+</html>
